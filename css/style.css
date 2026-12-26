@@ -16,7 +16,6 @@ body {
     line-height: 1.6;
 }
 
-
 /* =================================
    2. MAIN CONTAINER
 ================================= */
@@ -29,7 +28,6 @@ body {
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
 }
-
 
 /* =================================
    3. HEADER
@@ -50,7 +48,6 @@ body {
     color: #718096;
     font-size: 16px;
 }
-
 
 /* =================================
    4. TASK FORM
@@ -119,7 +116,6 @@ body {
     background-color: #554be8;
 }
 
-
 /* =================================
    5. FILTER SECTION
 ================================= */
@@ -161,7 +157,6 @@ body {
     color: white;
     border-color: #6c63ff;
 }
-
 
 /* =================================
    6. TASK LIST
@@ -211,7 +206,6 @@ body {
     gap: 8px;
 }
 
-
 /* =================================
    7. PRIORITY LABELS
 ================================= */
@@ -243,7 +237,6 @@ body {
     font-weight: bold;
 }
 
-
 /* =================================
    8. TASK ACTION BUTTONS
 ================================= */
@@ -274,7 +267,6 @@ body {
     background-color: #fecaca;
 }
 
-
 /* =================================
    9. COMPLETED TASK
 ================================= */
@@ -288,7 +280,6 @@ body {
     color: #9ca3af;
 }
 
-
 /* =================================
    10. FOOTER
 ================================= */
@@ -301,4 +292,98 @@ body {
     color: #718096;
     font-size: 13px;
 }
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    /* Main container */
+    .container {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    /* Stack form fields vertically */
+    .task-form-section form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .form-group {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .form-group input,
+    .form-group select {
+        width: 100%;
+    }
+
+    /* Add Task button */
+    .add-task-btn {
+        width: 100%;
+    }
+
+    /* Filter section */
+    .filter-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .filter-buttons {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .filter-btn {
+        flex: 1;
+    }
+
+    /* Task cards */
+    .task-item {
+        flex-wrap: wrap;
+    }
+
+    .task-details {
+        min-width: 0;
+    }
+
+    .task-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .task-form-section {
+        padding: 18px;
+    }
+
+    .task-form-section h2 {
+        font-size: 20px;
+    }
+
+    .task-item {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .filter-btn {
+        padding: 9px 8px;
+        font-size: 13px;
+    }
+}
+
 
